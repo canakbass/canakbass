@@ -9,8 +9,8 @@ Mekatronik ve yazılım mühendisliği çift anadal öğrencisiyim. Robotik, Uni
 ## 📝 Hakkımda
 - **Uzmanlık Alanlarım:** Machine Learning, Robotik sistemler, AI tabanlı otomasyon, Unity ile 2D/3D geliştirme, sensör veri analizi ve makine öğrenimi.
 - **Deneyimlerim:** LTA Technologies'te tam zamanlı stajyer olarak çalıştım (2025), takım çalışması, zaman yönetimi ve gerçek proje katkı becerilerimi geliştirdim.
-- **Hobilerim ve İlgi Alanlarım:** Hackathon'lara katılmak, açık kaynak projelere katkıda bulunmak, AI ve robotik yarışmaları (örneğin Teknofest).
-- **Hedeflerim:** Yenilikçi teknolojilerle sürdürülebilir çözümler geliştirmek, özellikle geri dönüşüm odaklı 3D yazıcılar ve otonom araçlar üzerine.
+- **Hobilerim ve İlgi Alanlarım:** Hackathon'lara katılmak, açık kaynak projelere katkıda bulunmak; Gamejam, AI ve robotik yarışmalarına katılmak.
+- **Hedeflerim:** Yenilikçi teknolojilerle sürdürülebilir çözümler geliştirmek. Bilime katkıda bulunmak.
 
 ## 🛠️ Tech Stack
 ![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
@@ -24,25 +24,8 @@ Mekatronik ve yazılım mühendisliği çift anadal öğrencisiyim. Robotik, Uni
 ![Ansys](https://img.shields.io/badge/Ansys-000000?style=for-the-badge&logo=ansys&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-## 🔑 Ana Projelerim
-- **Teknofest UGV Projesi:** Otonom kara aracı tasarımı; senaryo simülasyonu, sensör veri analizi ve sağlam kontrol yazılımı üzerine odaklandım. 🚗🤖
-- **AI Pencere Temizleme Robotu:** Bilgisayar görüşü tabanlı yol planlama ve engel tespiti entegrasyonuyla otonom temizlik robotu geliştirdim. 🧼📸
-- **Ev Tabanlı 3D Yazıcı (Geri Dönüşüm):** Plastik atıkları yeniden kullanılabilir filamentlere dönüştüren sistem; mekanik tasarım ve kontrol sistemleri uzmanlığı. ♻️🖨️
-- **Robotik Süreç Otomasyonu (RPA) Raporu:** Çeşitli sektörlerde RPA uygulamalarını analiz ederek iş süreçlerini optimize ettim. 📊🤖
-- **Gerçek Zamanlı Görüntü İşleme (Hackathon):** Simüle edilmiş fabrika ortamında gerçek zamanlı kusur tespit sistemi geliştirdim. 🏭🔍
-- **Çizgi Takip ve Robotik Projeler:** AI destekli, PID kontrollü ve lojik kapı tabanlı robotlar için çeşitli yarışmalarda çalıştım. 🏎️⚙️
-
-## 📊 GitHub İstatistiklerim
-![Can'ın GitHub Stats](https://github-readme-stats.vercel.app/api?username=canakbass&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=canakbass&layout=compact&theme=radical)
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com?user=canakbass&theme=radical)
-
 ## 📫 İletişim
 - 📍 **Konum:** istanbul, Türkiye
 - 📧 **E-posta:** [canakbasforspecial@gmail.com](mailto:canakbasforspecial@gmail.com)
 - 🔗 **LinkedIn:** [LinkedIn Profilim](https://www.linkedin.com/in/canakbass) (Eğer varsa, yoksa ekle!)
 - 🌐 **Web Site:** [Kişisel Sitem](https://canakbas.com) (yakında gelecek)
-
----
-
-Teşekkürler ziyaretin için! Projelerimi incelemeyi ve yıldız bırakmayı unutma ⭐. İşbirliği için her zaman açığım! 🚀
