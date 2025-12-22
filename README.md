@@ -27,5 +27,5 @@ Mekatronik ve yazılım mühendisliği çift anadal öğrencisiyim. Robotik, Uni
 ## 📫 İletişim
 - 📍 **Konum:** istanbul, Türkiye
 - 📧 **E-posta:** [canakbasforspecial@gmail.com](mailto:canakbasforspecial@gmail.com)
-- 🔗 **LinkedIn:** [LinkedIn Profilim](https://www.linkedin.com/in/canakbass) (Eğer varsa, yoksa ekle!)
+- 🔗 **LinkedIn:** [LinkedIn Profilim](https://www.linkedin.com/in/canakbass)
 - 🌐 **Web Site:** [Kişisel Sitem](https://canakbas.com) (yakında gelecek)
