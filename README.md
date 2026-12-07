@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e2a4a,100:2c4a7e&height=170&section=header&text=Can%20Akba%C5%9F&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Mechatronics%20%26%20Software%20Engineering%20%C2%B7%20Embedded%20AI%20%C2%B7%20Computer%20Vision&descSize=15&descAlignY=58" width="100%" alt="Can Akbaş"/>
+<img src="assets/header.svg" width="100%" alt="Can Akbaş: Mechatronics &amp; Software Engineering · Embedded AI · Computer Vision"/>
 
 <a href="https://github.com/canakbass">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=C0392B&center=true&vCenter=true&width=620&lines=Running+ML+on+microcontrollers+and+Jetson-class+hardware;TinyML+%C2%B7+INT8+quantization+%C2%B7+pruning;Computer+vision+for+robots+that+have+no+LiDAR;Research+where+every+number+is+re-derived+by+a+script" alt="Typing SVG"/>
+  <img src="assets/typing.svg" alt="Running ML on microcontrollers and Jetson-class hardware"/>
 </a>
 
 <br/>
@@ -163,6 +163,6 @@ Drive the Unity Editor from any MCP client: build scenes, wire components, write
 
 <sub>🇹🇷 Türkçe de konuşabiliriz. Staj, proje ya da araştırma için yazmaktan çekinmeyin.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c4a7e,100:1e2a4a&height=90&section=footer" width="100%" alt=""/>
+<img src="assets/footer.svg" width="100%" alt=""/>
 
 </div>
