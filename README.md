@@ -63,7 +63,7 @@ Estimates motor **speed and torque** from d/q-axis currents and voltages, with n
 #### 🚜 [Zero-LiDAR Autonomous UGV (TEKNOFEST 2026)](https://github.com/canakbass/UGV-Without-Lidar-Sensor)
 <a href="https://github.com/canakbass/UGV-Without-Lidar-Sensor"><img src="https://github.com/canakbass/UGV-Without-Lidar-Sensor/raw/main/docs/assets/system_hud_preview.png" width="100%" alt="UGV telemetry HUD"/></a>
 
-Full autonomy stack for an unmanned ground vehicle that navigates **without LiDAR**: camera-based perception, a 10-stage mission state machine, ESP32 motor firmware and a **Unity digital twin** of the competition course. I led software for the 3-person team.
+Autonomy stack for an unmanned ground vehicle that navigates **without LiDAR**, developed and tested in simulation: camera-based perception, a 10-stage mission state machine and a **Unity digital twin** of the competition course, plus draft ESP32 motor firmware. I led software for the 3-person team.
 
 <sub>ROS 2 · OpenCV · Unity 3D · ESP32 / PlatformIO · React telemetry</sub>
 
