@@ -153,6 +153,8 @@ Drive the Unity Editor from any MCP client: build scenes, wire components, write
 
 - [**madeni-para-tanima**](https://github.com/canakbass/madeni-para-tanima): Turkish coin recognition from phone photos (k-NN, decision tree) on a self-collected 220-image dataset; 100 % test accuracy fell to 10 % in a field test under new lighting, and the repo shows why and how it was brought back to 89 %
 - [**statoris-mcsa**](https://github.com/canakbass/statoris-mcsa): induction motor fault diagnosis from panel current and voltage, with a simulator, a C99 feature engine and a local demo
+- [**ARRoboticSim**](https://github.com/canakbass/ARRoboticSim): Unity app that places a Stäubli TX90 robot arm in augmented reality and moves it with forward/inverse kinematics and task sequences
+- [**sese-donen-kafa**](https://github.com/canakbass/sese-donen-kafa): an Arduino Uno with two microphones that finds where a sound comes from, tells a clap from a whistle and turns a servo head towards it, with the machine learning models running on the board
 - [**TriMind-DRQN**](https://github.com/canakbass/TriMind-DRQN): three DRQN agents with different temperaments vote on obstacle avoidance using only two ultrasonic sensors and an IMU (simulation)
 - [**genetik-algoritma-minimizasyon-ve-pid**](https://github.com/canakbass/genetik-algoritma-minimizasyon-ve-pid): a genetic algorithm written from scratch, used for function minimization and PID tuning
 - [**Fast-Test-Case-With-RL**](https://github.com/canakbass/Fast-Test-Case-With-RL): reinforcement learning agent that generates Python test cases using boundary value analysis and coverage maximization
