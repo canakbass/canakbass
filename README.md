@@ -39,7 +39,7 @@ I'm a double-major **Mechatronics** (GPA 3.94) and **Software Engineering** (GPA
 
 Spacecraft motion planner in simulation: an egocentric **PointNet** proposes the path, and a repair step based on **artificial potential fields** pushes it out of obstacles.
 
-**~1 ms** per plan on a laptop CPU (APF alone: ~4.7 ms) · collision-free in **99.5 %** of 200 test scenes · **~1 MB** model
+**~2.7 ms** median per plan on a Raspberry Pi 5 (APF alone: ~12.5 ms), ~1 ms on a laptop CPU · collision-free in **99.5 %** of 200 test scenes · **~1 MB** model
 
 <sub>PyTorch · PointNet · APF</sub>
 
