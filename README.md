@@ -37,11 +37,11 @@ I'm a double-major **Mechatronics** (GPA 3.94) and **Software Engineering** (GPA
 #### 🚀 [Safe Real-Time Trajectory Planner](https://github.com/canakbass/Safe-Real-Time-Trajectory-Generation)
 <a href="https://github.com/canakbass/Safe-Real-Time-Trajectory-Generation"><img src="https://github.com/canakbass/Safe-Real-Time-Trajectory-Generation/raw/main/results/demo_v5_dynamic_4view.gif" width="100%" alt="Trajectory planner demo"/></a>
 
-Hybrid spacecraft motion planner: an egocentric **PointNet** proposes the path, **Artificial Potential Fields** keep it safe around moving debris.
+Spacecraft motion planner in simulation: an egocentric **PointNet** proposes the path, and a repair step based on **artificial potential fields** pushes it out of obstacles.
 
-**4.3 ms** per plan (APF alone: 28.8 ms) · **< 1 MB** model · fits a **Jetson Nano**
+**~1 ms** per plan on a laptop CPU (APF alone: ~4.7 ms) · collision-free in **99.5 %** of 200 test scenes · **~1 MB** model
 
-<sub>PyTorch · PointNet · APF · Edge inference</sub>
+<sub>PyTorch · PointNet · APF</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -51,7 +51,7 @@ Hybrid spacecraft motion planner: an egocentric **PointNet** proposes the path, 
 
 Estimates motor **speed and torque** from d/q-axis currents and voltages, with no encoder and no torque transducer. Six model families benchmarked on accuracy *and* on-device cost; the Optuna-tuned winner ships as dependency-free C.
 
-**48 KB** of pure C on an **ESP32** · torque R² 0.9998, MAE 0.14 Nm
+**48 KB** of dependency-free C source (≈10 KB compiled for an **ESP32**) · torque MAE 0.14 Nm on a random row split of bench data; the README explains why unseen sessions will be harder
 
 <sub>TinyML · scikit-learn · PyTorch · Optuna · m2cgen · Embedded C</sub>
 
@@ -65,7 +65,7 @@ Estimates motor **speed and torque** from d/q-axis currents and voltages, with n
 
 Full autonomy stack for an unmanned ground vehicle that navigates **without LiDAR**: camera-based perception, a 10-stage mission state machine, ESP32 motor firmware and a **Unity digital twin** of the competition course. I led software for the 3-person team.
 
-<sub>ROS 2 · OpenCV · YOLOv8 · Unity 3D · ESP32 / PlatformIO · React telemetry</sub>
+<sub>ROS 2 · OpenCV · Unity 3D · ESP32 / PlatformIO · React telemetry</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -152,6 +152,9 @@ Drive the Unity Editor from any MCP client: build scenes, wire components, write
 <br/>
 
 - [**madeni-para-tanima**](https://github.com/canakbass/madeni-para-tanima): Turkish coin recognition from phone photos (k-NN, decision tree) on a self-collected 220-image dataset; 100 % test accuracy fell to 10 % in a field test under new lighting, and the repo shows why and how it was brought back to 89 %
+- [**statoris-mcsa**](https://github.com/canakbass/statoris-mcsa): induction motor fault diagnosis from panel current and voltage, with a simulator, a C99 feature engine and a local demo
+- [**TriMind-DRQN**](https://github.com/canakbass/TriMind-DRQN): three DRQN agents with different temperaments vote on obstacle avoidance using only two ultrasonic sensors and an IMU (simulation)
+- [**genetik-algoritma-minimizasyon-ve-pid**](https://github.com/canakbass/genetik-algoritma-minimizasyon-ve-pid): a genetic algorithm written from scratch, used for function minimization and PID tuning
 - [**Fast-Test-Case-With-RL**](https://github.com/canakbass/Fast-Test-Case-With-RL): reinforcement learning agent that generates Python test cases using boundary value analysis and coverage maximization
 - [**AI-powered energy price prediction**](https://github.com/canakbass/AI-powered-energy-price-prediction-application-for-businesses): electricity price forecasting built on service-oriented architecture
 - [**Manga-Webtoon-Translator**](https://github.com/canakbass/Manga-Webtoon-Translator) · [**Fast-Clip-Maker**](https://github.com/canakbass/Fast-Clip-Maker-): automatic comic translation and a local, open-source short-clip generator
