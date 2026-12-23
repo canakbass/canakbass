@@ -156,8 +156,8 @@ Drive the Unity Editor from any MCP client: build scenes, wire components, write
 - [**TriMind-DRQN**](https://github.com/canakbass/TriMind-DRQN): three DRQN agents with different temperaments vote on obstacle avoidance using only two ultrasonic sensors and an IMU (simulation)
 - [**genetik-algoritma-minimizasyon-ve-pid**](https://github.com/canakbass/genetik-algoritma-minimizasyon-ve-pid): a genetic algorithm written from scratch, used for function minimization and PID tuning
 - [**Fast-Test-Case-With-RL**](https://github.com/canakbass/Fast-Test-Case-With-RL): reinforcement learning agent that generates Python test cases using boundary value analysis and coverage maximization
-- [**AI-powered energy price prediction**](https://github.com/canakbass/AI-powered-energy-price-prediction-application-for-businesses): electricity price forecasting built on service-oriented architecture
-- [**Manga-Webtoon-Translator**](https://github.com/canakbass/Manga-Webtoon-Translator) · [**Fast-Clip-Maker**](https://github.com/canakbass/Fast-Clip-Maker-): automatic comic translation and a local, open-source short-clip generator
+- [**AI-powered energy price prediction**](https://github.com/canakbass/energy-price-prediction): electricity price forecasting built on service-oriented architecture
+- [**Manga-Webtoon-Translator**](https://github.com/canakbass/Manga-Webtoon-Translator) · [**Fast-Clip-Maker**](https://github.com/canakbass/Fast-Clip-Maker): automatic comic translation and a local, open-source short-clip generator
 - [**Line-Follower-Robot**](https://github.com/canakbass/Line-Follower-Robot) · [**Sumo robot**](https://github.com/canakbass/an-sumo-robot-without-line-follower-sensor) · [**Arduino alarm bot**](https://github.com/canakbass/An-Alarmbot-with-Arduino): where it all started
 
 </details>
